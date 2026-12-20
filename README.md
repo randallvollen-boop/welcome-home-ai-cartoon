@@ -4,9 +4,15 @@ A tired penguin chick finds a light in the snow and a seal pup waiting at the do
 
 ![The chick gives the pup two pats, then rests its flipper on the fur](media/pat.gif)
 
-[Watch the blocking draft](media/blocking.mp4) · [Watch the polished preview](media/polish.mp4) · [Watch the new opening](media/opening.mp4) · [▶ Making-of on YouTube](https://www.youtube.com/watch?v=-DHjqqYqWT8)
+## Watch
 
-The clips here are silent. The films with sound belong in **Releases**. See the [release checklist](BUILD_NOTES.md#release-checklist) for filenames and delivery status.
+| Film | Length | Where |
+|---|---|---|
+| **Welcome Home** (with sound) | about 30 s | YouTube link coming soon |
+| **Keep Warm · Go On · Welcome Home**, the full story | about 75 s | YouTube link coming soon |
+| **How we made it** | 94 s | [▶ Making-of on YouTube](https://www.youtube.com/watch?v=-DHjqqYqWT8) |
+
+Silent work-in-progress clips from this repo: [blocking draft](media/blocking.mp4) · [polished preview](media/polish.mp4) · [the new opening](media/opening.mp4).
 
 ## The story in five shots
 
