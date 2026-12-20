@@ -1,0 +1,13 @@
+/keep-warm/
+/toolkit-revision.txt
+.venv/
+__pycache__/
+.DS_Store
+*.blend*
+*.exr
+*.wav
+build/
+renders/
+output/
+audio/samples/
+.env

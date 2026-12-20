@@ -1,0 +1,9 @@
+# Post-production, sample synthesis and H.264 packet checks (Python 3.12).
+av
+numpy
+opencv-python-headless
+opencolorio
+OpenEXR
+pedalboard
+scipy
+soundfile

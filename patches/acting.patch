@@ -1,0 +1,33 @@
+--- a/src/anim.py
++++ b/src/anim.py
+@@ -154,0 +155,2 @@
++        for n in ('sad', 'up', 'dn', 'cheek', 'squint'):                 # Go On: per-side face offsets
++            self.ch[n + 'L'] = z.copy(); self.ch[n + 'R'] = z.copy()     # (added to the shared value; 0 = mirrored as before)
+@@ -263,0 +266,3 @@
++            for label, key in [('browSad', 'sad'), ('browUp', 'up'), ('browDn', 'dn'),
++                               ('cheek', 'cheek'), ('squint', 'squint')]:
++                m[label + '_' + sn] = c[key] + c[key + sn]
+@@ -361,0 +367,2 @@
++
++from seal_controls import SealCtl
+--- a/src/film.py
++++ b/src/film.py
+@@ -807,0 +808,10 @@
++
++LEN.update({7: 120, 8: 110, 9: 96, 10: 132, 11: 200})
++
++def _home_builder(number):
++    def build():
++        import welcome_home_shots
++        return getattr(welcome_home_shots, f"shot{number}")()
++    return build
++
++shot7, shot8, shot9, shot10, shot11 = map(_home_builder, range(7, 12))
+--- a/src/chick.py
++++ b/src/chick.py
+@@ -168,0 +169,2 @@
++    if tint is not None:
++        iris = t.vmath('MULTIPLY', iris, tint)
+@@ -177,0 +180,2 @@
++    if sclera is not None:
++        scl = t.vmath('MULTIPLY', scl, sclera)
