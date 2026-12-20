@@ -4,7 +4,7 @@ A tired penguin chick finds a light in the snow and a seal pup waiting at the do
 
 ![The chick gives the pup two pats, then rests its flipper on the fur](media/pat.gif)
 
-[Watch the blocking draft](media/blocking.mp4) · [Watch the polished preview](media/polish.mp4) · [Watch the new opening](media/opening.mp4) · [Making-of](YOUTUBE_URL)
+[Watch the blocking draft](media/blocking.mp4) · [Watch the polished preview](media/polish.mp4) · [Watch the new opening](media/opening.mp4) · Making-of video: coming soon on YouTube
 
 The clips here are silent. The films with sound belong in **Releases**. See the [release checklist](BUILD_NOTES.md#release-checklist) for filenames and delivery status.
 
@@ -75,4 +75,4 @@ Setup clones Keep Warm at **HEAD** because the source copy has no upstream revis
 
 ## Licenses
 
-**LICENSE_TBD** — Randy is choosing a license for our contributions. Keep Warm has no license in the source record. Its files, including the color configuration, are excluded. VSCO 2 CE samples are CC0 and downloaded separately. The credits above identify the sources of the tools and material.
+Our code is under the [MIT License](LICENSE). Our docs and media are under [CC BY 4.0](LICENSE-docs-media.md). Keep Warm has no license in its repository, so none of its files are included here: `setup.sh` downloads it from the original repository. VSCO 2 CE samples are CC0 and downloaded separately.

@@ -13,7 +13,7 @@ Claude can attach the following files from the production workspace to the GitHu
 | `output/Full_Length.mp4` | Attach when delivered. The titled edit and its optional `output/Full_Length_phone.mp4` were pending. |
 | `renders/makingof/Making_of_Welcome_Home.mp4` | Attach the delivered edit. Only a work copy existed. The optional mobile filename ends in `_phone.mp4`. |
 
-The last C2 receipt observed at 8:51 pm brought the total to 62 of 192 opening frames. The earlier report recorded 50. The [timeline](docs/TIMELINE.md) ends with the latest supported milestone. No final C2 approval, finish time or release URL was available. Replace `YOUTUBE_URL` when the making-of is posted. Randy’s license choice remains `LICENSE_TBD`.
+The last C2 receipt observed at 8:51 pm brought the total to 62 of 192 opening frames. The earlier report recorded 50. The [timeline](docs/TIMELINE.md) ends with the latest supported milestone. No final C2 approval, finish time or release URL was available. Randy chose MIT for code and CC BY 4.0 for docs and media.
 
 ## Contents and provenance
 
