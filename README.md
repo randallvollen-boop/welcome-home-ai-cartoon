@@ -4,7 +4,7 @@ A tired penguin chick finds a light in the snow and a seal pup waiting at the do
 
 ![The chick gives the pup two pats, then rests its flipper on the fur](media/pat.gif)
 
-[Watch the blocking draft](media/blocking.mp4) · [Watch the polished preview](media/polish.mp4) · [Watch the new opening](media/opening.mp4) · Making-of video: coming soon on YouTube
+[Watch the blocking draft](media/blocking.mp4) · [Watch the polished preview](media/polish.mp4) · [Watch the new opening](media/opening.mp4) · [▶ Making-of on YouTube](https://www.youtube.com/watch?v=-DHjqqYqWT8)
 
 The clips here are silent. The films with sound belong in **Releases**. See the [release checklist](BUILD_NOTES.md#release-checklist) for filenames and delivery status.
 
